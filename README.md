@@ -28,3 +28,6 @@
 23. []()
 24. []()
 25. []()
+
+
+[Novo Sistec](https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/sistec)
