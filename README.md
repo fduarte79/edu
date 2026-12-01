@@ -28,6 +28,6 @@
 23. []()
 24. []()
 25. []()
-
+26. [Portaria SETEC/MEC nº 58, de 10 de outubro de 2026](https://mecnormas.mec.gov.br/pesquisa/detalhar/16015)
 
 [Novo Sistec](https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/sistec)
