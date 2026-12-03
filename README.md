@@ -30,6 +30,6 @@
 25. []()
 26. [Portaria SETEC/MEC nº 58, de 10 de outubro de 2026](https://mecnormas.mec.gov.br/pesquisa/detalhar/16015)
 
-[Novo Sistec](https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/sistec)
-[Dúvidas - Novo Sistec](https://teams.microsoft.com/l/channel/19%3Acec4ff2041234616b715a746d31fd174%40thread.tacv2/D%C3%BAvidas?groupId=82c1b99d-18fe-4853-b41a-e8522ea5714e&tenantId=b8c25932-5e76-4b2b-9c53-d41745e9c92d)
+[Novo Sistec](https://www.gov.br/mec/pt-br/acesso-a-informacao/institucional/estrutura-organizacional/orgaos-especificos-singulares/secretaria-de-educacao-profissional/sistec)\
+[Dúvidas - Novo Sistec](https://teams.microsoft.com/l/channel/19%3Acec4ff2041234616b715a746d31fd174%40thread.tacv2/D%C3%BAvidas?groupId=82c1b99d-18fe-4853-b41a-e8522ea5714e&tenantId=b8c25932-5e76-4b2b-9c53-d41745e9c92d)\
 cgasetec@mec.gov.br
